@@ -24,3 +24,167 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+
+
+/* TOKEN TUNER - MIDNIGHT AURORA THEME */
+
+:root {
+  --font-geist-sans: Arial, Helvetica, sans-serif;
+  --font-geist-mono: "Cascadia Code", Consolas, monospace;
+  --background: #080d25;
+  --surface: #111936;
+  --surface-light: #192449;
+  --purple: #8b5cf6;
+  --violet: #672bdb;
+  --teal: #00d9d0;
+  --blue: #258bff;
+  --text: #f8faff;
+  --muted: #a4b0cc;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+#main-content {
+  scroll-margin-top: 5rem;
+}
+
+body {
+  background:
+    radial-gradient(
+      circle at 10% 5%,
+      rgba(103, 43, 219, 0.18),
+      transparent 32%
+    ),
+    radial-gradient(
+      circle at 90% 20%,
+      rgba(0, 217, 208, 0.10),
+      transparent 30%
+    ),
+    var(--background);
+  color: var(--text);
+}
+
+/* Gradient headings */
+
+.gradient-text {
+  background: linear-gradient(
+    90deg,
+    #ffffff,
+    #00d9d0,
+    #a855f7
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Glass cards */
+
+.glass-card {
+  background: linear-gradient(
+    135deg,
+    rgba(25, 36, 73, 0.88),
+    rgba(14, 22, 49, 0.92)
+  );
+  border: 1px solid rgba(139, 92, 246, 0.25);
+  border-radius: 18px;
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.2);
+  backdrop-filter: blur(14px);
+  transition: all 0.3s ease;
+}
+
+.glass-card:hover {
+  border-color: rgba(0, 217, 208, 0.55);
+  transform: translateY(-3px);
+  box-shadow: 0 12px 35px rgba(0, 217, 208, 0.08);
+}
+
+/* Gradient buttons */
+
+.gradient-button {
+  background: linear-gradient(
+    110deg,
+    #00cfc5,
+    #258bff,
+    #8b5cf6
+  );
+  color: #ffffff;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+}
+
+.gradient-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(0, 217, 208, 0.25);
+}
+
+/* Colored glow */
+
+.neon-glow {
+  box-shadow:
+    0 0 20px rgba(0, 217, 208, 0.12),
+    0 0 45px rgba(139, 92, 246, 0.08);
+}
+
+/* Inputs */
+
+input,
+select,
+textarea {
+  accent-color: #00d9d0;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: none;
+  border-color: #00d9d0;
+  box-shadow: 0 0 0 3px rgba(0, 217, 208, 0.12);
+}
+
+/* Smooth transitions */
+
+button,
+a {
+  transition: all 0.25s ease;
+}
+
+::selection {
+  background: #672bdb;
+  color: white;
+}
+
+/* Keep keyboard focus visible against the dark surfaces and neon accents. */
+:where(a, button, input, select, textarea, summary, [tabindex]):focus-visible {
+  outline: 3px solid #5eead4;
+  outline-offset: 3px;
+  box-shadow: 0 0 0 2px #080d25;
+}
+
+/* Small helper text needs enough contrast on the app's dark backgrounds. */
+.text-gray-500 {
+  color: #9ca3af;
+}
+
+.text-slate-500 {
+  color: #94a3b8;
+}
+
+::placeholder {
+  color: #94a3b8;
+  opacity: 1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
