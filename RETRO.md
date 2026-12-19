@@ -20,4 +20,8 @@ I used Codex as a coding assistant to inspect and update the existing TokenTuner
 
 ## 5. Self-rating
 
-Candidate input required. Rate discipline, code quality, design sense, problem-solving, and product thinking from 1–10, and add one honest sentence explaining each rating. Do not submit ratings written by the assistant as your own assessment.
+- Discipline: 7/10 — The project was deployed and verified, though the daily work log wasn’t kept contemporaneously.
+- Code quality: 8/10 — Shared cost calculations, 35 passing tests, and successful lint and build checks; some integrations remain unimplemented.
+- Design sense: 7/10 — The app preserves a consistent visual style and responsive layouts; manual browser checks may still find issues.
+- Problem-solving: 8/10 — Calculation validation, the NaN input issue, and sourced pricing were addressed.
+- Product thinking: 7/10 — Interview feedback and limitations are documented; billing integration and measured model-quality comparisons aren’t implemented.
