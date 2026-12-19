@@ -1,6 +1,8 @@
 # Automated Tests
 
-Run the current suite with `npm test`. The only automated test file is `src/lib/cost-engine.test.ts`; it currently contains 32 Vitest cases. The cases cover:
+Run the current suite with `npm test`. It contains **35 Vitest tests** in two files:
+
+- `src/lib/cost-engine.test.ts` — 32 cases covering:
 
 - Normal monthly calculation and input/output cost breakdown.
 - Daily, fixed 30-day monthly, and fixed 365-day annual estimates.
@@ -14,6 +16,7 @@ Run the current suite with `npm test`. The only automated test file is `src/lib/
 - Zero-cost scenarios and invalid savings assumptions.
 - Six NaN/Infinity input variants.
 - Monthly usage totals and unsafe usage rejection.
+- `src/lib/provider-pricing.test.ts` — 3 cases checking unique preset IDs, finite/non-negative prices with HTTPS source URLs and check dates, and presence of the six provider families including hosted open-weight models.
 
 ## Assignment coverage gaps
 

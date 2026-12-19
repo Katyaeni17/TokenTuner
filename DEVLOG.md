@@ -19,4 +19,6 @@ This log summarizes the implementation sequence reflected in the project and wor
 
 ## Still required for the assignment
 
-This log is a summary based on visible code and task history, not a dated activity record. Complete `BUILD_LOG.md` from actual notes/calendar/terminal history; do not infer hours or fabricate events.
+This log is a summary based on visible code and task history, not a dated activity record. Complete `BUILD_LOG.md` from actual notes/calendar/terminal history; do not infer hours or fabricate events. The supplied research profiles are simulated, so three real customer interviews are still required.
+
+The assignment's required LLM-powered intake, multi-line workload and quality-tier recommendations, cache/batch/routing/committed-capacity analysis, persistent lead capture and email, and shareable report URLs are not implemented in this prototype. `PROMPTS.md`, `MODEL_TIERS.md`, and `TESTS.md` describe these gaps. Do not present the prototype as satisfying those MVP requirements.

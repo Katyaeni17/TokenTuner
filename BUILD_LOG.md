@@ -1,8 +1,8 @@
 # Build Log — evidence-based reconstruction
 
-This is reconstructed from the Git history, the dated interview notes, and the project verification record. It is not a contemporaneous daily log. Exact daily work hours were not recorded, so they are marked as untracked rather than guessed. The available records do not establish six separate workdays; add any missing entries only from your own calendar, notes, or records.
+This is reconstructed from the Git history, dated scenario metadata, and project verification record. It is not a contemporaneous daily log. The source research file identifies the customer profiles as simulated, so their dates and durations are not evidence of actual interviews or work. Exact daily work hours were not recorded, so they are marked as untracked rather than guessed. The available records do not establish six separate workdays; add any missing entries only from your own calendar, notes, or records.
 
-## 15 December 2026
+## Day 1 — 2026-12-15
 
 **Hours worked:** Not recorded.
 **Shipped today:** Git history shows the initial Next.js starter commit.
@@ -10,27 +10,27 @@ This is reconstructed from the Git history, the dated interview notes, and the p
 **Stuck on:** No contemporaneous blocker note is available.
 **Tomorrow:** No contemporaneous plan is available.
 
-## 17 December 2026
+## Day 3 — 2026-12-17
 
-**Hours worked:** 12-minute customer interview confirmed; total project hours not recorded.
-**Shipped today:** Recorded anonymous Software Developer interview notes.
-**Learned:** The respondent estimated $30–$50 monthly API spend and described difficulty separating input/output costs, forecasting bills, and controlling repeated calls and long prompts.
+**Hours worked:** Not recorded. The 12-minute time shown in scenario metadata is not a verified interview or work session.
+**Shipped today:** No verified project activity is recorded for this date. The Software Developer profile is labeled simulated in the source research notes.
+**Learned:** No validated customer learning. The scenario raises hypotheses about input/output pricing, cost forecasts, repeated calls, and long prompts.
 **Stuck on:** No contemporaneous blocker note is available.
 **Tomorrow:** No contemporaneous plan is available.
 
-## 18 December 2026
+## Day 4 — 2026-12-18
 
-**Hours worked:** 12-minute customer interview confirmed; total project hours not recorded.
-**Shipped today:** Recorded anonymous Backend Developer interview notes.
-**Learned:** The respondent uses provider dashboards and spreadsheets and highlighted changing request volume, repeated backend calls, and unnecessary context as cost challenges.
+**Hours worked:** Not recorded. The 12-minute time shown in scenario metadata is not a verified interview or work session.
+**Shipped today:** No verified project activity is recorded for this date. The Backend Developer profile is labeled simulated in the source research notes.
+**Learned:** No validated customer learning. The scenario raises hypotheses about variable request volume, repeated backend calls, and unnecessary context.
 **Stuck on:** No contemporaneous blocker note is available.
 **Tomorrow:** No contemporaneous plan is available.
 
-## 19 December 2026
+## Day 5 — 2026-12-19
 
-**Hours worked:** 12-minute customer interview confirmed; additional project hours not recorded.
-**Shipped today:** Recorded anonymous Full-Stack Developer interview notes; added source-linked provider price presets and documentation; the recorded verification run passed 35 tests, ESLint, and the production build.
-**Learned:** The respondent emphasized cost forecasting and model comparison; provider prices need dated sources and clear limitations. The current project does not measure model quality or guarantee savings.
+**Hours worked:** Not recorded. The 12-minute time shown in scenario metadata is not a verified interview or work session.
+**Shipped today:** Git history records project and documentation commits on this date, including source-linked provider price presets. The recorded verification run passed 35 tests, ESLint, and the production build.
+**Learned:** The Full-Stack Developer scenario raises hypotheses about cost forecasting and model comparison, but is not validated customer learning. Provider prices need dated sources and clear limitations. The current project does not measure model quality or guarantee savings.
 **Stuck on:** No contemporaneous blocker note is available.
 **Tomorrow:** No contemporaneous plan is available.
 

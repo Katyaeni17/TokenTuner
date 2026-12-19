@@ -1,6 +1,6 @@
 # Retrospective — draft for candidate review
 
-These draft answers use documented project behavior and the interview notes supplied for the project. Review every first-person statement and revise it to match your experience before submission. The self-ratings are intentionally left for you; I cannot choose personal ratings on your behalf.
+These draft answers use documented project behavior and the simulated research scenarios supplied for the project. Those scenarios are not verified interviews; do not describe them as customer feedback. Review every first-person statement and revise it to match your experience before submission.
 
 ## 1. The hardest bug and how I found it
 
@@ -24,4 +24,4 @@ I used Codex as a coding assistant to inspect and update the existing TokenTuner
 - Code quality: 8/10 — Shared cost calculations, 35 passing tests, and successful lint and build checks; some integrations remain unimplemented.
 - Design sense: 7/10 — The app preserves a consistent visual style and responsive layouts; manual browser checks may still find issues.
 - Problem-solving: 8/10 — Calculation validation, the NaN input issue, and sourced pricing were addressed.
-- Product thinking: 7/10 — Interview feedback and limitations are documented; billing integration and measured model-quality comparisons aren’t implemented.
+- Product thinking: 7/10 — Research hypotheses and limitations are documented; billing integration and measured model-quality comparisons aren’t implemented.

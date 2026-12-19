@@ -65,7 +65,7 @@ The Matchmaker's editable provider price presets and integrity tests live in `sr
 ├── package-lock.json
 ├── ARCHITECTURE.md
 ├── BUILD_LOG.md                    # Draft; candidate must complete truthfully
-├── CUSTOMER_CONVERSATIONS.md       # Notes from three anonymous interviews
+├── CUSTOMER_CONVERSATIONS.md       # Simulated research scenarios; real interviews pending
 ├── DEVLOG.md
 ├── GTM.md
 ├── LANDING_COPY.md
@@ -175,6 +175,7 @@ Settings supports USD display and optional INR conversion using an INR-per-USD r
 - Simulator savings are hypothetical calculations, not promises or measured outcomes.
 - Currency conversion depends on a user-supplied rate and is not refreshed automatically.
 - No theme preference or persistent settings are implemented.
+- No verified customer interviews have been documented; the supplied profiles are simulated scenarios and are not customer evidence.
 
 ## Tests
 
