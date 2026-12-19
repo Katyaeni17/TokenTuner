@@ -113,7 +113,7 @@ The application has no runtime environment variables. To create your own hosted 
 
 **Public project repository:** [Add the exact public repository URL before submission.]
 
-**Deployed application:** [Add the reachable production URL before submission.]
+**Deployed application:** [https://token-tuner.vercel.app/](https://token-tuner.vercel.app/)
 
 ## Screenshots and demo video
 
