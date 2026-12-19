@@ -7,7 +7,7 @@ This log summarizes the implementation sequence reflected in the project and wor
 3. **Cost consistency and validation** — Routed applicable token estimates through the shared engine; added safeguards for invalid, non-finite, and unsafe estimates and documented fixed 30-day/365-day conventions.
 4. **Navigation and settings** — Added shared navigation, fixed settings routing, and added session-only USD/INR display preferences.
 5. **Accessibility and responsive UX** — Added associated labels, visible focus states, live validation/result announcements, mobile adjustments, and clearer illustrative-data messaging.
-6. **Documentation and final review** — Replaced the starter README with implementation-specific setup, architecture, calculations, and limitations. Added a notice explaining that Matchmaker presets are illustrative.
+6. **Documentation and final review** — Replaced the starter README with implementation-specific setup, architecture, calculations, and limitations. Matchmaker presets are dated, source-linked standard-rate snapshots, not live pricing.
 7. **Price provenance** — Added dated official list-rate snapshots with source links as editable Matchmaker presets. DeepSeek's documented two-family coverage and Groq's preview-model status remain explicit.
 
 ## Current verification

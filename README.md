@@ -109,7 +109,7 @@ npm start        # Serve a previously created production build
 
 ## Deployment
 
-The application has no runtime environment variables. To create your own hosted instance, import this repository into a supported Next.js host (for example, Vercel), use `npm run build` as the build command, and deploy the resulting Next.js application using that host's standard Next.js integration. A production deployment has not been verified from this workspace.
+The application has no runtime environment variables. It is deployed at [token-tuner.vercel.app](https://token-tuner.vercel.app/); the URL opened successfully and Vercel showed a Ready Production deployment. Check Vercel to confirm any newer GitHub commit has finished deploying.
 
 **Public project repository:** [https://github.com/Katyaeni17/TokenTuner](https://github.com/Katyaeni17/TokenTuner)
 
