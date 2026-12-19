@@ -65,7 +65,7 @@ The Matchmaker's editable provider price presets and integrity tests live in `sr
 ├── package-lock.json
 ├── ARCHITECTURE.md
 ├── BUILD_LOG.md                    # Draft; candidate must complete truthfully
-├── CUSTOMER_CONVERSATIONS.md       # Real interview notes still required
+├── CUSTOMER_CONVERSATIONS.md       # Notes from three anonymous interviews
 ├── DEVLOG.md
 ├── GTM.md
 ├── LANDING_COPY.md
@@ -73,7 +73,7 @@ The Matchmaker's editable provider price presets and integrity tests live in `sr
 ├── MODEL_TIERS.md                  # Provider/benchmark evidence still required
 ├── PRICING_SOURCES.md              # Dated official price snapshots and caveats
 ├── PROMPTS.md                      # No LLM prompt is implemented yet
-├── RETRO.md                        # Candidate answers still required
+├── RETRO.md                        # Draft answers; candidate self-rating required
 ├── TESTS.md
 ├── tsconfig.json
 └── vitest.config.ts
@@ -111,7 +111,7 @@ npm start        # Serve a previously created production build
 
 The application has no runtime environment variables. To create your own hosted instance, import this repository into a supported Next.js host (for example, Vercel), use `npm run build` as the build command, and deploy the resulting Next.js application using that host's standard Next.js integration. A production deployment has not been verified from this workspace.
 
-**Public project repository:** [Add the exact public repository URL before submission.]
+**Public project repository:** [https://github.com/Katyaeni17/TokenTuner](https://github.com/Katyaeni17/TokenTuner)
 
 **Deployed application:** [https://token-tuner.vercel.app/](https://token-tuner.vercel.app/)
 

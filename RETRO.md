@@ -1,23 +1,23 @@
-# Retrospective — candidate input required
+# Retrospective — draft for candidate review
 
-This file is a response outline, not a completed personal retrospective. Replace each prompt with a truthful 150–400 word first-person answer. Do not submit the prompts as answers.
+These draft answers use documented project behavior and the interview notes supplied for the project. Review every first-person statement and revise it to match your experience before submission. The self-ratings are intentionally left for you; I cannot choose personal ratings on your behalf.
 
 ## 1. The hardest bug and how I found it
 
-[Describe the real bug, what you suspected, what you tried, what evidence identified the cause, and what fixed it.]
+One concrete bug was the Matchmaker rendering a React warning that an input received `NaN` for its `value`. The warning pointed to a model price field. A blank or invalid numeric entry could become a non-finite number, which is not a valid controlled input value. The fix keeps invalid fields visually blank and lets the existing validation prevent a calculation until the values are valid. I did not weaken validation to hide the issue. The cost engine tests cover `NaN` and infinity, and the project verification record shows the tests, lint, and production build passed. The useful lesson was to handle the display state and calculation validity separately: a blank field should look blank, while invalid input must still block a misleading result.
 
 ## 2. A decision I reversed
 
-[Describe the original decision, the evidence or feedback that changed your mind, the replacement, and the trade-off.]
+The Matchmaker originally relied on user-entered model names and prices, while the assignment called for provider pricing sources. Leaving illustrative values in place would have made it hard to distinguish estimates from verified rates. The project now has editable presets linked to official pricing pages, with the check date and caveats recorded in the app and `PRICING_SOURCES.md`. The preset list is limited and is not refreshed automatically; provider pricing conditions such as caching, batching, and long-context rates are not all modeled. I kept custom price entry so a user can still use a rate that applies to their own account or pricing tier. This addresses source transparency while making clear that the catalog is not a live billing integration or quality benchmark.
 
 ## 3. How my intake prompt evolved
 
-[If no LLM intake prompt was built, state that clearly. If you later implement one, include a real input that broke an earlier prompt and explain the change.]
+TokenTuner does not currently use an LLM intake prompt. Workload intake and token estimation use local heuristics; the app does not send user text to an AI service. There is therefore no prompt history or prompt revision to describe. This keeps the current estimator lightweight and avoids an API dependency, but the parser and token count are approximations and can miss context or tokenize text differently from a provider. A future AI-assisted intake feature would need a documented prompt, representative inputs that fail, validation of structured output, and clear handling of user data before it could be described as implemented.
 
 ## 4. How I used AI coding tools
 
-[Name the tools actually used, the tasks they helped with, what you verified yourself, and one real mistake you caught.]
+I used Codex as a coding assistant to inspect and update the existing TokenTuner project, including cost calculations, tests, navigation, source-linked price presets, and project documentation. I reviewed the resulting files and ran the project checks rather than treating generated changes as verified automatically. The recorded verification was 35 passing Vitest tests, a successful ESLint run, and a successful production build that generated the application routes. One issue caught during review was the Matchmaker's `NaN` input warning; another submission gap was that illustrative or user-entered prices alone did not meet the assignment's request for official pricing sources. The price catalog now links to provider sources, but it remains a dated snapshot that needs future review. Edit this answer if the tools or verification work do not match your own experience.
 
 ## 5. Self-rating
 
-[Rate discipline, code quality, design sense, problem-solving, and product thinking from 1–10. Give one honest sentence of reasoning for each rating.]
+Candidate input required. Rate discipline, code quality, design sense, problem-solving, and product thinking from 1–10, and add one honest sentence explaining each rating. Do not submit ratings written by the assistant as your own assessment.
